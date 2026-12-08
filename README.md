@@ -1,0 +1,1 @@
+# makefun-one-sentence-that-makes-a-stranger-smile
